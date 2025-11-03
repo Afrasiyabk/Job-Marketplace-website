@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="png" href="./public/jobhunt.png" />
+    <title>Job Portal Client</title>
+
+    <!-- Tailwind Play CDN (no postcss or tailwind.config.js required) -->
+    <script>
+      // Tailwind CDN config: enable class-based dark mode and customize a little
+      window.tailwind = {
+        config: {
+          darkMode: 'class',
+          theme: {
+            extend: {
+              colors: {
+                brand: {
+                  50: '#f5f8ff',
+                  500: '#2563eb',
+                  700: '#1d4ed8'
+                }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
